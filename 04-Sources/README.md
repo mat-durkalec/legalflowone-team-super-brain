@@ -7,3 +7,7 @@ Link to external sources from knowledge pages when copying is unnecessary. If th
 Do not treat a derived extract as independent corroboration of its original.
 
 [Source extract template](../05-Templates/source-extract.md)
+
+## Źródła LegalFlowOne
+
+- [Wyciąg z briefu do inicjalizacji zespołu](legalflowone-brief.md) — kontekst dostarczony przez użytkownika, opracowany 30 listopada 2026 r.; bez niezależnej weryfikacji badań i dokumentów decyzji.
